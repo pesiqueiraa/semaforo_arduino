@@ -26,7 +26,7 @@ O arquivo com o código está em `sketch_oct16a.ino`. Comportamento esperado:
 3. Conecte o Arduino e clique em "Enviar" (Upload).
 
 
-### Vídeo do circuito real
+### Vídeo do semáforo
 <div style="text-align: center;">
 <img title="Led Interno" src="assets\video.gif" width="200" height="">
 </div>
